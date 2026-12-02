@@ -1,0 +1,7 @@
+.venv/
+.openminion/
+.scoutdesk/
+__pycache__/
+*.pyc
+.env
+run-log.txt
